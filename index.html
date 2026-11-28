@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Frogger — Android arcade adventure by Krishna Patil Rajput. 50 challenging levels, joystick & touch controls, fantasy enemies, coins, and increasing difficulty. Coming soon to Google Play!">
+    <meta name="theme-color" content="#0a1f0a">
+    <meta property="og:title" content="Frogger | Android Arcade Adventure (Coming Soon)">
+    <meta property="og:description"
+        content="Jump into the adventure. Survive every challenge. 50 levels of arcade action. Coming soon to Google Play.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/frogger-icon.png">
+    <title>Frogger | Android Arcade Adventure by Krishna Patil Rajput</title>
+    <link rel="icon" type="image/png" href="assets/frogger-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <header class="site-header" id="siteHeader">
+        <nav class="nav container" aria-label="Main navigation">
+            <a href="#home" class="nav-logo" aria-label="Frogger home">
+                <img src="assets/frogger-icon.png" alt="Frogger logo" width="42" height="42">
+                <span>FROGGER</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu"
+                aria-label="Toggle navigation menu">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Game</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#gameplay" class="nav-link">Gameplay</a></li>
+                <li><a href="#levels" class="nav-link">Levels</a></li>
+                <li><a href="#developer" class="nav-link">Developer</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ========== HERO ========== -->
+        <section class="hero section" id="home">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="hero-grid"></div>
+                <div class="hero-glow hero-glow-1"></div>
+                <div class="hero-glow hero-glow-2"></div>
+                <div class="floating-elements" aria-hidden="true">
+                    <span class="float-el float-coin">⬤</span>
+                    <span class="float-el float-star">★</span>
+                    <span class="float-el float-frog">🐸</span>
+                    <span class="float-el float-coin2">⬤</span>
+                    <span class="float-el float-star2">★</span>
+                </div>
+            </div>
+
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <span class="hero-badge">Android Arcade Adventure</span>
+                    <h1 class="hero-title">FROGGER</h1>
+                    <p class="hero-subtitle">Jump Into the Adventure. Survive Every Challenge!</p>
+                    <p class="hero-desc">Experience an exciting arcade adventure where you control a brave frog, avoid
+                        dangerous obstacles, defeat fantasy enemies and complete 50 challenging levels.</p>
+                    <div class="hero-actions">
+                        <!-- Coming Soon Button instead of Download -->
+                        <button class="btn btn-primary coming-soon-btn" disabled
+                            style="cursor: not-allowed; opacity: 0.8;">
+                            <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"
+                                aria-hidden="true">
+                                <path
+                                    d="M3.6 2.4c-.2.2-.3.6-.3 1v17.2c0 .4.1.8.3 1l9.1-9.6L3.6 2.4zm10.2 9.6L4.8 21.4l12.4-7.1-3.4-2.3zm3.9-2.6l-3.1-2.1L6.2 3l11.5 6.4zm0 5.2l-3.1 2.1L6.2 21l11.5-6.4z" />
+                            </svg>
+                            Coming Soon on Google Play
+                        </button>
+                        <a href="#about" class="btn btn-outline">Explore Game</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-logo-wrap">
+                        <img src="assets/frogger-icon.png" alt="Frogger game logo featuring a jumping frog"
+                            class="hero-logo" width="420" height="420">
+                        <div class="hero-ring" aria-hidden="true"></div>
+                        <div class="hero-ring hero-ring-2" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">The Adventure</span>
+                    <h2 class="section-title">About <span class="accent">Frogger</span></h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text glass-card reveal">
+                        <p>Frogger is an exciting Android arcade adventure game featuring challenging levels, obstacles,
+                            enemies, coins and action-packed gameplay.</p>
+                        <p>Take control of your frog, explore different challenges, avoid dangerous obstacles, collect
+                            rewards and defeat enemies using your available projectiles.</p>
+                        <p>With 50 levels and progressively increasing difficulty, every stage brings a new challenge.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-num" data-counter="50">0</span>
+                                <span class="stat-label">Levels</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num">Android</span>
+                                <span class="stat-label">Platform</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-num">Arcade</span>
+                                <span class="stat-label">Genre</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-visual reveal">
+                        <div class="about-img-wrap glass-card">
+                            <!-- Using frogger-icon.png as placeholder since hero-background.jpg is missing -->
+                            <img src="assets/frogger-icon.png" alt="Frogger game scene placeholder" width="600"
+                                height="400" loading="lazy" style="object-fit: contain; background: #0a1f0a;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FEATURES ========== -->
+        <section class="section features" id="features">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">Game Features</span>
+                    <h2 class="section-title">What Makes <span class="accent">Frogger</span> Special</h2>
+                    <p class="section-sub">Eight reasons to dive into the arcade adventure.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">🎯</div>
+                        <h3>50 Challenging Levels</h3>
+                        <p>Progress through 50 levels with increasing difficulty.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">🕹️</div>
+                        <h3>Interactive Controls</h3>
+                        <p>Control the frog using joystick and touch controls.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Action Gameplay</h3>
+                        <p>Shoot projectiles in different directions to defeat fantasy enemies.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">🪙</div>
+                        <h3>Coin Collection</h3>
+                        <p>Collect coins during your adventure.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">👾</div>
+                        <h3>Enemy Challenges</h3>
+                        <p>Face different fantasy enemies throughout your journey.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">📈</div>
+                        <h3>Increasing Difficulty</h3>
+                        <p>Experience progressively harder challenges.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">🎮</div>
+                        <h3>Arcade Experience</h3>
+                        <p>Enjoy colorful graphics and exciting arcade gameplay.</p>
+                    </article>
+                    <article class="feature-card glass-card reveal">
+                        <div class="feature-icon">📱</div>
+                        <h3>Android Optimized</h3>
+                        <p>Designed for Android mobile devices.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== GAMEPLAY GALLERY ========== -->
+        <section class="section gameplay" id="gameplay">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">Gameplay Showcase</span>
+                    <h2 class="section-title">See <span class="accent">Frogger</span> in Action</h2>
+                    <p class="section-sub">Tap any screenshot to expand it. Replace the placeholders in
+                        <code>assets/</code> with your real gameplay captures.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Using frogger-icon.png as placeholder for all gameplay images since they are missing -->
+                    <button class="gallery-item glass-card reveal" data-lightbox="assets/frogger-icon.png"
+                        data-caption="Gameplay Screenshot 1" aria-label="Expand Gameplay Screenshot 1">
+                        <img src="assets/frogger-icon.png" alt="Gameplay Screenshot 1" loading="lazy" width="400"
+                            height="300" style="object-fit: contain; background: #0a1f0a;">
+                        <span class="gallery-caption">Gameplay 1</span>
+                    </button>
+                    <button class="gallery-item glass-card reveal" data-lightbox="assets/frogger-icon.png"
+                        data-caption="Gameplay Screenshot 2" aria-label="Expand Gameplay Screenshot 2">
+                        <img src="assets/frogger-icon.png" alt="Gameplay Screenshot 2" loading="lazy" width="400"
+                            height="300" style="object-fit: contain; background: #0a1f0a;">
+                        <span class="gallery-caption">Gameplay 2</span>
+                    </button>
+                    <button class="gallery-item glass-card reveal" data-lightbox="assets/frogger-icon.png"
+                        data-caption="Gameplay Screenshot 3" aria-label="Expand Gameplay Screenshot 3">
+                        <img src="assets/frogger-icon.png" alt="Gameplay Screenshot 3" loading="lazy" width="400"
+                            height="300" style="object-fit: contain; background: #0a1f0a;">
+                        <span class="gallery-caption">Gameplay 3</span>
+                    </button>
+                    <button class="gallery-item glass-card reveal" data-lightbox="assets/frogger-icon.png"
+                        data-caption="Gameplay Screenshot 4" aria-label="Expand Gameplay Screenshot 4">
+                        <img src="assets/frogger-icon.png" alt="Gameplay Screenshot 4" loading="lazy" width="400"
+                            height="300" style="object-fit: contain; background: #0a1f0a;">
+                        <span class="gallery-caption">Gameplay 4</span>
+                    </button>
+                    <button class="gallery-item glass-card reveal" data-lightbox="assets/frogger-icon.png"
+                        data-caption="Gameplay Screenshot 5" aria-label="Expand Gameplay Screenshot 5">
+                        <img src="assets/frogger-icon.png" alt="Gameplay Screenshot 5" loading="lazy" width="400"
+                            height="300" style="object-fit: contain; background: #0a1f0a;">
+                        <span class="gallery-caption">Gameplay 5</span>
+                    </button>
+                    <button class="gallery-item glass-card reveal" data-lightbox="assets/frogger-icon.png"
+                        data-caption="Gameplay Screenshot 6" aria-label="Expand Gameplay Screenshot 6">
+                        <img src="assets/frogger-icon.png" alt="Gameplay Screenshot 6" loading="lazy" width="400"
+                            height="300" style="object-fit: contain; background: #0a1f0a;">
+                        <span class="gallery-caption">Gameplay 6</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== LEVELS ========== -->
+        <section class="section levels" id="levels">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">50 Levels</span>
+                    <h2 class="section-title">Explore the <span class="accent">Levels</span></h2>
+                    <p class="section-sub">Difficulty rises as you progress. Master every stage.</p>
+                </div>
+
+                <div class="level-tiers">
+                    <div class="level-tier tier-easy glass-card reveal">
+                        <div class="tier-header">
+                            <span class="tier-badge easy">Easy</span>
+                            <h3>Levels 1–20</h3>
+                        </div>
+                        <p>Learn the controls, collect coins and clear early obstacles.</p>
+                        <div class="level-chips">
+                            <span class="chip unlocked">1</span><span class="chip unlocked">2</span><span
+                                class="chip unlocked">3</span><span class="chip unlocked">4</span><span
+                                class="chip unlocked">5</span>
+                            <span class="chip unlocked">6</span><span class="chip unlocked">7</span><span
+                                class="chip unlocked">8</span><span class="chip unlocked">9</span><span
+                                class="chip unlocked">10</span>
+                            <span class="chip unlocked">11</span><span class="chip unlocked">12</span><span
+                                class="chip unlocked">13</span><span class="chip unlocked">14</span><span
+                                class="chip unlocked">15</span>
+                            <span class="chip unlocked">16</span><span class="chip unlocked">17</span><span
+                                class="chip unlocked">18</span><span class="chip unlocked">19</span><span
+                                class="chip unlocked">20</span>
+                        </div>
+                    </div>
+
+                    <div class="level-tier tier-medium glass-card reveal">
+                        <div class="tier-header">
+                            <span class="tier-badge medium">Medium</span>
+                            <h3>Levels 21–35</h3>
+                        </div>
+                        <p>More obstacles, tougher enemies and trickier paths.</p>
+                        <div class="level-chips">
+                            <span class="chip unlocked">21</span><span class="chip unlocked">22</span><span
+                                class="chip unlocked">23</span><span class="chip unlocked">24</span><span
+                                class="chip unlocked">25</span>
+                            <span class="chip unlocked">26</span><span class="chip locked">27</span><span
+                                class="chip locked">28</span><span class="chip locked">29</span><span
+                                class="chip locked">30</span>
+                            <span class="chip locked">31</span><span class="chip locked">32</span><span
+                                class="chip locked">33</span><span class="chip locked">34</span><span
+                                class="chip locked">35</span>
+                        </div>
+                    </div>
+
+                    <div class="level-tier tier-hard glass-card reveal">
+                        <div class="tier-header">
+                            <span class="tier-badge hard">Hard</span>
+                            <h3>Levels 36–50</h3>
+                        </div>
+                        <p>Maximum challenge. Precise movement and sharp shooting required.</p>
+                        <div class="level-chips">
+                            <span class="chip locked">36</span><span class="chip locked">37</span><span
+                                class="chip locked">38</span><span class="chip locked">39</span><span
+                                class="chip locked">40</span>
+                            <span class="chip locked">41</span><span class="chip locked">42</span><span
+                                class="chip locked">43</span><span class="chip locked">44</span><span
+                                class="chip locked">45</span>
+                            <span class="chip locked">46</span><span class="chip locked">47</span><span
+                                class="chip locked">48</span><span class="chip locked">49</span><span
+                                class="chip locked">50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DEVELOPER ========== -->
+        <section class="section developer" id="developer">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">Meet the Developer</span>
+                    <h2 class="section-title">Behind the <span class="accent">Arcade</span></h2>
+                </div>
+
+                <div class="developer-card glass-card reveal">
+                    <div class="dev-photo-wrap">
+                        <!-- Using developer.jpg instead of developer-photo.png based on your folder structure -->
+                        <img src="assets/developer.png" alt="Krishna Patil Rajput developer photo" class="dev-photo"
+                            width="160" height="160" style="object-fit: cover;">
+                        <!-- Using developer.png instead of developer-logo.png based on your folder structure -->
+
+                    </div>
+                    <div class="dev-info">
+                        <h3 class="dev-name">Krishna Patil Rajput</h3>
+                        <p class="dev-formal">Formal name: Krishna Ajaysing Patil</p>
+                        <p class="dev-role">Independent Android Game Developer | Full-Stack Developer</p>
+                        <p class="dev-bio">Frogger is an independent game project developed by Krishna Patil Rajput.
+                            Passionate about Android development, interactive games and creating engaging digital
+                            experiences.</p>
+                        <div class="dev-actions">
+                            <a href="https://github.com/Krishna67890" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline btn-sm">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                                    <path
+                                        d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 5.1 18.3 5.4 18.3 5.4c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z" />
+                                </svg>
+                                GitHub
+                            </a>
+                            <a href="https://krishna-patil-rajput.vercel.app" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary btn-sm">Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== DOWNLOAD (COMING SOON) ========== -->
+        <section class="section download" id="download">
+            <div class="container">
+                <div class="download-card glass-card reveal">
+                    <div class="download-glow" aria-hidden="true"></div>
+                    <h2 class="download-title">Ready for the <span class="accent">Frogger</span> Adventure?</h2>
+                    <p class="download-desc">Frogger is coming soon to Google Play. Get ready for a 50-level arcade
+                        adventure.</p>
+
+                    <!-- Coming Soon Badge instead of link -->
+                    <div
+                        style="display: inline-flex; align-items: center; gap: 12px; background: rgba(57, 255, 107, 0.1); border: 2px solid rgba(57, 255, 107, 0.4); padding: 16px 32px; border-radius: 14px; margin: 20px 0;">
+                        <span style="font-size: 1.5rem;">⏳</span>
+                        <span
+                            style="font-family: var(--font-display); font-weight: 700; color: var(--neon); letter-spacing: 0.06em; font-size: 1.1rem;">Coming
+                            Soon on Google Play</span>
+                    </div>
+
+                    <p class="download-note" style="margin-top: 16px;">
+                        Stay tuned! The game is currently in development.
+                        Follow the developer on GitHub for updates.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FAQ ========== -->
+        <section class="section faq" id="faq">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">FAQ</span>
+                    <h2 class="section-title">Frequently Asked <span class="accent">Questions</span></h2>
+                </div>
+
+                <div class="faq-list reveal">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What is Frogger?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Frogger is an Android arcade adventure game where you control a brave frog, avoid
+                                dangerous obstacles, defeat fantasy enemies and complete 50 challenging levels.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How many levels are available?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Frogger features 50 levels, with difficulty increasing progressively as you advance.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is Frogger available on Android?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. Frogger is an Android arcade adventure game designed and optimized for Android
+                                mobile devices. It is currently in development and coming soon to Google Play.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>How do I control the frog?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You control the frog using joystick and touch controls.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I collect coins?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. You can collect coins during your adventure.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I defeat enemies?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes. You can shoot projectiles in different directions to defeat fantasy enemies.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is Frogger free to download?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The game is currently coming soon to Google Play. Download availability and pricing will
+                                be confirmed on the official Google Play listing upon release.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-tag">Contact</span>
+                    <h2 class="section-title">Get in <span class="accent">Touch</span></h2>
+                    <p class="section-sub">Reach out to the developer behind Frogger.</p>
+                </div>
+
+                <div class="contact-grid">
+
+                    <a href="mailto:krishna.coders12@gmail.com" class="contact-card glass-card reveal">
+                        <span class="contact-icon">✉️</span>
+                        <h3>Email</h3>
+                        <p>krishna.coders12@gmail.com</p>
+                        <span class="contact-note">krishna.coders12@gmail.com</span>
+                    </a>
+                    <a href="https://github.com/Krishna67890" target="_blank" rel="noopener noreferrer"
+                        class="contact-card glass-card reveal">
+                        <span class="contact-icon">
+                            <img src="assets/github.png" alt="GitHub Icon" class="contact-img-icon">
+                        </span>
+                        <h3>GitHub</h3>
+                        <p>github.com/Krishna67890</p>
+                        <span class="contact-note">Open source & projects</span>
+                    </a>
+                    <a href="https://krishna-patil-rajput.vercel.app" target="_blank" rel="noopener noreferrer"
+                        class="contact-card glass-card reveal">
+                        <span class="contact-icon">🌐</span>
+                        <h3>Portfolio</h3>
+                        <p>krishna-patil-rajput.vercel.app</p>
+                        <span class="contact-note">See more work</span>
+                    </a>
+                    <!-- Kept privacy link as it's part of standard web structure, even if not a file yet -->
+                    <a href="https://krishna67890.github.io/Frogger-Privacy-Policy/"
+                        class="contact-card glass-card reveal">
+                        <span class="contact-icon">🔒</span>
+                        <h3>Privacy Policy</h3>
+                        <p>Read the policy</p>
+                        <span class="contact-note">Your data matters</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="nav-logo">
+                        <img src="assets/frogger-icon.png" alt="Frogger logo" width="36" height="36">
+                        <span>FROGGER</span>
+                    </a>
+                    <p>Frogger — Android Arcade Adventure</p>
+                    <p>Developed by Krishna Patil Rajput</p>
+                </div>
+
+                <nav class="footer-links" aria-label="Footer navigation">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#features">Features</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="https://krishna-patil-rajput.vercel.app" target="_blank"
+                        rel="noopener noreferrer">Developer Portfolio</a>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Krishna Patil Rajput. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+    </button>
+
+    <!-- ========== LIGHTBOX ========== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close image preview">&times;</button>
+        <figure class="lightbox-figure">
+            <img src="" alt="" id="lightboxImg">
+            <figcaption id="lightboxCaption"></figcaption>
+        </figure>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
